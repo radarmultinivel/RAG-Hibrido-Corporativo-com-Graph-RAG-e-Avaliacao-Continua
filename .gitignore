@@ -1,0 +1,8 @@
+chroma_db/
+.env
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env.local
